@@ -2,7 +2,7 @@ prefix=/home/runner/work/tglib-bench-tdlib-build/td
 
 Name: tde2e
 Description: Telegram Library - E2E
-Version: 1.8.65
+Version: 1.8.73
 
 CFlags: -I"${prefix}/include"
 Libs: -L"${prefix}/lib" -ltde2e
